@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>InstallInspector</AssemblyName>
+    <RootNamespace>InstallInspector</RootNamespace>
+    <AssemblyTitle>Installer Inspector</AssemblyTitle>
+    <Product>Installer Inspector</Product>
+    <Description>Static analyzer for Windows installers (MSI/EXE) to identify silent installation and uninstallation parameters.</Description>
+    <Company>Open Source Utility</Company>
+    <Copyright>Copyright © 2026</Copyright>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+  </PropertyGroup>
+
+</Project>
